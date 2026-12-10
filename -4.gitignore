@@ -1,0 +1,13 @@
+# Business files that must never be committed
+*.pdf
+*.xlsx
+*.csv
+*.zip
+receipt*.html
+Mukasfa-records-*
+
+# System and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
